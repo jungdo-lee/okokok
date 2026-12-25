@@ -73,6 +73,8 @@ pnpm dev                     # http://localhost:3000
 
 Sign in and create an API key in the console. Both clients need it.
 
+To trigger scheduled publishing from an external cron, set `CRON_SECRET` and call `POST /api/cron/schedule-executor` with `Authorization: Bearer <CRON_SECRET>`. The endpoint rejects all requests when the variable is not set.
+
 ### 3. Web portal
 
 ```bash
@@ -111,6 +113,5 @@ Integration guides (Korean): [web](admin_ok/WEB_OK_GUIDE.md), [mobile](admin_ok/
 Review these before deploying:
 
 - The web and mobile clients embed the API key in their bundles, so treat it as public. Limit its scopes and allowed origins.
-- `POST /api/cron/schedule-executor` has no authentication. Protect or remove it.
 - Subscriber endpoints identify users only by the `X-Subscriber-Id` header. There is no end-user login.
 - There are no automated tests.

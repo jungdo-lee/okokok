@@ -157,6 +157,7 @@ NEXT_PUBLIC_SUPABASE_ANON_KEY=your-anon-key
 SUPABASE_SERVICE_ROLE_KEY=your-service-role-key
 JWT_SECRET=your-jwt-secret
 JWT_REFRESH_SECRET=your-jwt-refresh-secret
+CRON_SECRET=your-cron-secret
 ```
 
 ### DB 마이그레이션
